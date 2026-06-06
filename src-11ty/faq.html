@@ -1,0 +1,120 @@
+---
+layout: base_card_with_hero
+title: FAQ
+description: Answers to all your questions about My OVYON OS.
+---
+
+<style>
+  .back {
+    padding: 8px 16px 0;
+  }
+  .section-header {
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    padding: 4px 16px;
+    text-transform: uppercase;
+  }
+  .redirects {
+    margin-top: 1em;
+  }
+  .redirects a {
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    line-height: 60px;
+    color: black;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23212121"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z" /></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding: 0 16px;
+    border-top: 1px solid #e8e8e8;
+  }
+
+  .redirects a .badge {
+    display: none;
+    align-items: center;
+  }
+
+  @media all and (min-width: 600px) {
+    .redirects a .badge {
+      display: flex;
+    }
+  }
+</style>
+
+<div class="back">
+  <a href="/">&laquo; Back to My OVYON OS</a>
+</div>
+
+<h1 class="card-header">Frequently Asked Questions</h1>
+
+<div class="section-header">What does My OVYON OS solve?</div>
+<div class="card-content">
+  <p>
+    To be more helpful, the documentation wants to link the user to a specific
+    page in their instance. However, each OVYON OS instance is hosted at a
+    different url.
+  </p>
+  <p>
+    My OVYON OS allows users to store the URL of their instance so that
+    the documentation can link the user directly to the right page in their
+    instance.
+  </p>
+  <p>
+    All the data is stored in your browser. At no point will any data leave your
+    network. My OVYON OS only redirects you to pages that provide you with
+    information about your instance or help you start an action.
+  </p>
+  <p>
+    Following a link from My OVYON OS will never make any changes to your
+    instance.
+  </p>
+</div>
+
+<div class="section-header" id="404">
+  Why do I get a "404 Not Found" when I open a link?
+</div>
+<div class="card-content">
+  <p>
+    This website requires you to run at least OVYON OS 2021.3 and have the
+    <a href="https://www.ovyon.io/integrations/my/"
+      >"my" integration</a
+    >
+    enabled.
+  </p>
+</div>
+
+<div class="section-header">
+  Will this allow anyone to link me to any url on my instance?
+</div>
+<div class="card-content">
+  <p>
+    No, this is not possible. All links and their parameters are pre-defined in
+    this website and in the "my" integration in OVYON OS.
+  </p>
+</div>
+
+<div class="section-header">
+  How can I disable this website from working for my instance?
+</div>
+<div class="card-content">
+  <p>
+    This website does not work unless you configure the URL of your Home
+    Assistant instance.
+  </p>
+</div>
+
+<div class="section-header" id="supported-pages">What pages are supported?</div>
+<div class="redirects">
+  {% for redirect in redirects %} {% if redirect.deprecated != true %}
+  <a
+    href="{{ redirect | redirectExamplePath }}"
+    title="Introduced in {{ redirect.introduced | version }}."
+  >
+    {{ redirect.name }}
+    <div class="badge">
+      <img loading="lazy" src="/badges/{{redirect.redirect}}.svg" />
+    </div>
+  </a>
+  {% endif %} {% endfor %}
+</div>

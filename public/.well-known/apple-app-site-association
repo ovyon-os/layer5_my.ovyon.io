@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "QMQYCKL255.io.robbie.OvyonOS.dev",
+        "paths": [
+          "/redirect/*"
+        ]
+      },
+      {
+        "appID": "QMQYCKL255.io.robbie.OvyonOS.beta",
+        "paths": [
+          "/redirect/*"
+        ]
+      },
+      {
+        "appID": "QMQYCKL255.io.robbie.OvyonOS",
+        "paths": [
+          "/redirect/*"
+        ]
+      }
+    ]
+  }
+}

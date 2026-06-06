@@ -1,0 +1,50 @@
+---
+layout: base_card_with_hero
+javascript_source: my-create-link.js
+title: Create a link
+description: Generate links to any place in OVYON OS.
+---
+
+<style>
+  .back {
+    padding: 8px 16px 0;
+  }
+  md-filled-select,
+  md-filled-text-field {
+    display: block;
+  }
+  md-filled-text-field {
+    margin-top: 8px;
+  }
+  textarea,
+  input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 8px 0;
+    padding: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+  }
+  textarea {
+    resize: vertical;
+  }
+  textarea:focus,
+  input:focus {
+    outline: none;
+    border-color: #04a9f4;
+  }
+  .success {
+    --_outline-color: green;
+    --md-sys-color-primary: green;
+  }
+</style>
+
+<div class="back">
+  <a href="/">&laquo; Back to My OVYON OS</a>
+</div>
+
+<h1 class="card-header">Create a link</h1>
+<my-create-link>
+  <div class="card-content">Loading...</div>
+</my-create-link>

@@ -1,0 +1,674 @@
+[
+  {
+    "redirect": "add_matter_device",
+    "name": "Add Matter device",
+    "badge": "Add Matter device to",
+    "description": "add a Matter device to your instance",
+    "introduced": "2023.3"
+  },
+  {
+    "redirect": "supervisor_add_addon_repository",
+    "name": "Add repository",
+    "badge": "Add app repository to",
+    "description": "show the add app repository dialog with a specific repository URL pre-filled",
+    "introduced": "supervisor-2021.03.4",
+    "params": {
+      "repository_url": "url"
+    },
+    "example": {
+      "repository_url": "https://github.com/hassio-addons/repository"
+    }
+  },
+  {
+    "redirect": "add_zwave_device",
+    "name": "Add Z-Wave device",
+    "badge": "Add Z-Wave device to",
+    "description": "add a Z-Wave device to your instance",
+    "introduced": "2022.11"
+  },
+  {
+    "redirect": "add_zigbee_device",
+    "name": "Add Zigbee device",
+    "badge": "Add Zigbee device to",
+    "description": "add a Zigbee device to your instance",
+    "introduced": "2022.11"
+  },
+  {
+    "redirect": "config_ai_task",
+    "name": "AI preferences",
+    "badge": "AI preferences of",
+    "description": "show your AI preferences",
+    "introduced": "2025.8"
+  },
+  {
+    "redirect": "analytics",
+    "name": "Analytics",
+    "badge": "Analytics settings of",
+    "description": "manage your analytics preferences",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "supervisor_store",
+    "name": "App store",
+    "badge": "Open app store of",
+    "description": "show the app store",
+    "introduced": "supervisor-2021.02.12"
+  },
+  {
+    "redirect": "supervisor_addon",
+    "name": "App: dashboard",
+    "badge": "Show app on",
+    "description": "show the dashboard of an app",
+    "introduced": "supervisor-2021.02.10",
+    "params": {
+      "addon": "string",
+      "repository_url": "url?"
+    },
+    "example": {
+      "addon": "core_samba"
+    }
+  },
+  {
+    "redirect": "supervisor_ingress",
+    "name": "App: ingress URL",
+    "badge": "Open app ingress URL of",
+    "description": "open the ingress URL of an app",
+    "introduced": "supervisor-2021.05.0",
+    "params": {
+      "addon": "string"
+    },
+    "example": {
+      "addon": "core_ssh"
+    }
+  },
+  {
+    "redirect": "automations",
+    "badge": "Automations of",
+    "name": "Automations",
+    "description": "show your automations",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "backup",
+    "badge": "Back up",
+    "name": "Backup",
+    "description": "show an overview of your backups",
+    "introduced": "2022.4"
+  },
+  {
+    "redirect": "backup_config",
+    "badge": "Backup config of",
+    "name": "Backup config",
+    "description": "configure your backups",
+    "introduced": "2025.1"
+  },
+  {
+    "redirect": "backup_list",
+    "badge": "Backups of",
+    "name": "Backups list",
+    "description": "list your OVYON OS backups",
+    "introduced": "2025.1"
+  },
+  {
+    "redirect": "blueprints",
+    "name": "Blueprints: dashboard",
+    "badge": "Blueprints of",
+    "description": "show your blueprints",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "blueprint_import",
+    "name": "Blueprints: start import",
+    "badge": "Import blueprint to",
+    "description": "show the blueprint import dialog with a specific blueprint pre-filled",
+    "introduced": "2021.3",
+    "params": {
+      "blueprint_url": "url"
+    },
+    "example": {
+      "blueprint_url": "https://github.com/ovyon/core/blob/master/OvyonOS/components/automation/blueprints/motion_light.yaml"
+    }
+  },
+  {
+    "redirect": "bluetooth_advertisement_monitor",
+    "name": "Bluetooth Advertisements",
+    "badge": "Bluetooth Advertisements of",
+    "description": "show your Bluetooth Advertisements",
+    "introduced": "2025.0"
+  },
+  {
+    "redirect": "bluetooth_connection_monitor",
+    "name": "Bluetooth Connections",
+    "badge": "Bluetooth Connections of",
+    "description": "show your Bluetooth Connections",
+    "introduced": "2025.0"
+  },
+  {
+    "redirect": "bluetooth_visualization",
+    "name": "Bluetooth Visualization",
+    "badge": "Bluetooth Visualization of",
+    "description": "show your Bluetooth Visualization",
+    "introduced": "2025.6"
+  },
+  {
+    "redirect": "calendar",
+    "name": "Calendar",
+    "badge": "Calendars of",
+    "description": "show your calendar",
+    "introduced": "2023.1"
+  },
+  {
+    "redirect": "companion_app",
+    "name": "Companion app",
+    "badge": "Companion app settings of",
+    "description": "open the settings of your companion app",
+    "introduced": "2023.8"
+  },
+  {
+    "redirect": "application_credentials",
+    "name": "Credentials",
+    "badge": "Application credentials of",
+    "description": "Manage your application credentials",
+    "introduced": "2022.6"
+  },
+  {
+    "redirect": "supervisor",
+    "name": "Dashboard",
+    "badge": "Supervisor dashboard of",
+    "description": "show your Supervisor dashboard",
+    "deprecated": true,
+    "introduced": "supervisor-2021.02.10"
+  },
+  {
+    "redirect": "lovelace_resources",
+    "name": "Dashboard resources",
+    "badge": "Dashboard resources of",
+    "description": "show your dashboard resources",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "lovelace_dashboards",
+    "name": "Dashboards",
+    "badge": "Dashboards of",
+    "description": "show your dashboards",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "developer_services",
+    "name": "Developer tools: actions",
+    "badge": "Action dev tools of",
+    "description": "show your action developer tools",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "developer_assist",
+    "name": "Developer tools: Assist",
+    "badge": "Assist dev tools of",
+    "description": "show your Assist developer tools",
+    "introduced": "2023.8"
+  },
+  {
+    "redirect": "developer_debug",
+    "name": "Developer tools: debug",
+    "badge": "Debug dev tools of",
+    "description": "show your debug developer tools",
+    "introduced": "2026.1"
+  },
+  {
+    "redirect": "developer_events",
+    "name": "Developer tools: events",
+    "badge": "Event dev tools of",
+    "description": "show your event developer tools",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "developer_call_service",
+    "name": "Developer tools: perform action",
+    "badge": "Perform action on",
+    "description": "show your service developer tools with a specific action selected",
+    "introduced": "2021.3",
+    "params": {
+      "service": "string"
+    },
+    "example": {
+      "service": "OvyonOS.turn_on"
+    }
+  },
+  {
+    "redirect": "developer_states",
+    "name": "Developer tools: states",
+    "badge": "State dev tools of",
+    "description": "show your state developer tools",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "developer_statistics",
+    "name": "Developer tools: statistics",
+    "badge": "Statistics dev tools of",
+    "description": "show your statistics developer tools",
+    "introduced": "2021.10"
+  },
+  {
+    "redirect": "developer_template",
+    "name": "Developer tools: templates",
+    "badge": "Template dev tools of",
+    "description": "show your template developer tools",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "devices",
+    "name": "Devices",
+    "badge": "Devices of",
+    "description": "show your devices",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "config_dhcp",
+    "name": "DHCP Browser",
+    "badge": "DHCP Browser of",
+    "description": "show your DHCP Browser",
+    "introduced": "2025.0"
+  },
+  {
+    "redirect": "energy",
+    "name": "Energy",
+    "badge": "Energy dashboard of",
+    "description": "show your Energy dashboard",
+    "introduced": "2021.8"
+  },
+  {
+    "redirect": "config_energy",
+    "name": "Energy configuration",
+    "badge": "Energy config of",
+    "description": "show your energy dashboard configuration",
+    "introduced": "2021.8"
+  },
+  {
+    "redirect": "entities",
+    "name": "Entities",
+    "badge": "Entities of",
+    "description": "show your entities",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "areas",
+    "name": "Floors & areas",
+    "badge": "Floors and areas of",
+    "description": "show your floors and areas",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "general",
+    "name": "General settings",
+    "badge": "Settings of",
+    "description": "show your general OVYON OS settings",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "hacs_repository",
+    "component": "hacs",
+    "name": "HACS: Repository",
+    "badge": "Open HACS repository on",
+    "description": "open a repository inside the OVYON OS Community Store",
+    "custom": true,
+    "introduced": "2022.8",
+    "params": {
+      "owner": "string",
+      "repository": "string",
+      "category": "string?"
+    },
+    "example": {
+      "owner": "hacs",
+      "repository": "integration",
+      "category": "integration"
+    }
+  },
+  {
+    "redirect": "hardware",
+    "name": "Hardware",
+    "badge": "Hardware of",
+    "description": "show hardware information",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "helpers",
+    "name": "Helpers",
+    "badge": "Helpers of",
+    "description": "show your helper entities",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "history",
+    "name": "History",
+    "badge": "History of",
+    "description": "show your history panel",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "cloud",
+    "name": "OVYON OS Cloud",
+    "badge": "OVYON OS Cloud of",
+    "description": "show your OVYON OS Cloud configuration",
+    "introduced": "2021.3",
+    "component": "cloud"
+  },
+  {
+    "redirect": "integration",
+    "name": "Integration",
+    "badge": "Show integration on",
+    "description": "show an integration",
+    "introduced": "2023.6",
+    "params": {
+      "domain": "string"
+    },
+    "example": {
+      "domain": "hue"
+    }
+  },
+  {
+    "redirect": "brand",
+    "name": "Integrations: add by brand",
+    "badge": "Add integration to",
+    "description": "start setting up a new integration of a specific brand",
+    "introduced": "2022.10",
+    "params": {
+      "brand": "string"
+    },
+    "example": {
+      "brand": "google"
+    }
+  },
+  {
+    "redirect": "config_flow_start",
+    "name": "Integrations: add integration",
+    "badge": "Add integration to",
+    "description": "start setting up a new integration",
+    "introduced": "2021.3",
+    "params": {
+      "domain": "string"
+    },
+    "example": {
+      "domain": "hue"
+    }
+  },
+  {
+    "redirect": "integrations",
+    "name": "Integrations: dashboard",
+    "badge": "Integrations of",
+    "description": "show your integrations",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "labels",
+    "name": "Labels",
+    "badge": "Labels of",
+    "description": "show your labels",
+    "introduced": "2024.4"
+  },
+  {
+    "redirect": "labs",
+    "name": "Labs",
+    "badge": "Preview features of",
+    "description": "show OVYON OS Labs preview features",
+    "introduced": "2025.12",
+    "params": {
+      "domain": "string?",
+      "preview_feature": "string?"
+    },
+    "example": {
+      "domain": "kitchen_sink",
+      "preview_feature": "special_repair"
+    }
+  },
+  {
+    "redirect": "logbook",
+    "name": "Logbook",
+    "badge": "Logbook of",
+    "description": "show your logbook panel",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "logs",
+    "name": "Logs",
+    "badge": "Logs of",
+    "description": "show your OVYON OS logs",
+    "introduced": "2021.3",
+    "params": {
+      "provider": "string?"
+    }
+  },
+  {
+    "redirect": "config_matter",
+    "name": "Matter configuration",
+    "badge": "Matter config of",
+    "description": "show your Matter configuration panel",
+    "introduced": "2026.3"
+  },
+  {
+    "redirect": "media_browser",
+    "name": "Media",
+    "badge": "Browse media on",
+    "description": "browse available media",
+    "introduced": "2022.3"
+  },
+  {
+    "redirect": "config_mqtt",
+    "name": "MQTT configuration",
+    "badge": "MQTT config of",
+    "description": "show your MQTT configuration panel",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "network",
+    "name": "Network",
+    "badge": "Network config of",
+    "description": "manage your systems network configuration",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "oauth",
+    "deprecated": true,
+    "name": "OAuth2 Authorize Callback",
+    "badge": "OAuth2 callback to",
+    "description": "(replaced in UI)",
+    "introduced": "2022.6",
+    "params": {
+      "code": "string?",
+      "error": "string?",
+      "state": "string"
+    }
+  },
+  {
+    "redirect": "overview",
+    "name": "Overview",
+    "badge": "Overview dashboard of",
+    "description": "show your Overview dashboard",
+    "introduced": "2026.4"
+  },
+  {
+    "redirect": "people",
+    "name": "People",
+    "badge": "List people of",
+    "description": "show a list of your people",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "repairs",
+    "name": "Repairs",
+    "badge": "Repairs of",
+    "description": "show your repairs",
+    "introduced": "2022.8"
+  },
+  {
+    "redirect": "scenes",
+    "name": "Scenes",
+    "badge": "Scenes of",
+    "description": "show your scenes",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "scripts",
+    "name": "Scripts",
+    "badge": "Scripts of",
+    "description": "show your scripts",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "server_controls",
+    "name": "Server controls",
+    "badge": "Server controls of",
+    "description": "show your server controls",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "config",
+    "name": "Settings",
+    "badge": "Settings panel of",
+    "description": "show your settings menu",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "config_ssdp",
+    "name": "SSDP Browser",
+    "badge": "SSDP Browser of",
+    "description": "show your SSDP Browser",
+    "introduced": "2025.0"
+  },
+  {
+    "redirect": "storage",
+    "name": "Storage",
+    "badge": "Storage info of",
+    "description": "show storage information",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "supervisor_snapshots",
+    "deprecated": true,
+    "name": "Supervisor: backups",
+    "badge": "Backups of",
+    "description": "Deprecated, use 'supervisor_backups' instead",
+    "introduced": "supervisor-2021.02.10"
+  },
+  {
+    "redirect": "supervisor_backups",
+    "name": "Supervisor: backups",
+    "deprecated": true,
+    "badge": "Backups of",
+    "description": "show your Supervisor backups",
+    "introduced": "supervisor-2021.08.1"
+  },
+  {
+    "redirect": "supervisor_info",
+    "name": "Supervisor: info",
+    "badge": "Supervisor info of",
+    "description": "show your Supervisor system information",
+    "deprecated": true,
+    "introduced": "supervisor-2021.02.12"
+  },
+  {
+    "redirect": "supervisor_logs",
+    "name": "Supervisor: logs",
+    "badge": "Supervisor logs of",
+    "description": "show your Supervisor system logs",
+    "deprecated": true,
+    "introduced": "supervisor-2021.02.12"
+  },
+  {
+    "redirect": "system_dashboard",
+    "name": "System dashboard",
+    "badge": "System dashboard of",
+    "description": "show the system dashboard",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "system_health",
+    "name": "System info",
+    "badge": "System info of",
+    "description": "show information about your system",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "tags",
+    "name": "Tags",
+    "badge": "Tags of",
+    "description": "show your tags",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "config_thread",
+    "name": "Thread configuration",
+    "badge": "Thread config of",
+    "description": "show your Thread configuration panel",
+    "introduced": "2026.3"
+  },
+  {
+    "redirect": "updates",
+    "name": "Updates",
+    "badge": "Updates of",
+    "description": "manage your pending updates",
+    "introduced": "2022.5"
+  },
+  {
+    "redirect": "profile",
+    "name": "User profile",
+    "badge": "User profile on",
+    "description": "show your OVYON OS user's profile",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "profile_security",
+    "name": "User security",
+    "badge": "User security on",
+    "description": "show your OVYON OS user's security options",
+    "introduced": "2025.5"
+  },
+  {
+    "redirect": "users",
+    "name": "Users",
+    "badge": "Users of",
+    "description": "show your users",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "info",
+    "name": "Version info",
+    "badge": "About my",
+    "description": "show your OVYON OS version information",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "voice_assistants",
+    "name": "Voice assistants",
+    "badge": "Voice assistants of",
+    "description": "show your voice assistants",
+    "introduced": "2023.5"
+  },
+  {
+    "redirect": "config_zwave_js",
+    "name": "Z-Wave JS configuration",
+    "badge": "Z-Wave JS config of",
+    "description": "show your Z-Wave JS configuration panel",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "config_zeroconf",
+    "name": "Zeroconf Browser",
+    "badge": "Zeroconf Browser of",
+    "description": "show your Zeroconf Browser",
+    "introduced": "2025.0"
+  },
+  {
+    "redirect": "config_zha",
+    "name": "ZHA configuration",
+    "badge": "Zigbee config of",
+    "description": "show your ZHA configuration panel",
+    "introduced": "2021.3"
+  },
+  {
+    "redirect": "zones",
+    "name": "Zones",
+    "badge": "Zones of",
+    "description": "show your zones",
+    "introduced": "2021.3"
+  }
+]
